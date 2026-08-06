@@ -1,0 +1,156 @@
+{
+  "name": "D6E Brand Kit",
+  "manifestVersion": 1,
+  "assets": [
+    {
+      "id": "d6e-mark-primary",
+      "path": "logos/mark/d6e.svg",
+      "kind": "mark",
+      "format": "svg",
+      "width": 121,
+      "height": 105,
+      "viewBox": "0 0 121 105",
+      "color": "#231815",
+      "background": "light"
+    },
+    {
+      "id": "d6e-mark-white",
+      "path": "logos/mark/d6e-white.svg",
+      "kind": "mark",
+      "format": "svg",
+      "width": 121,
+      "height": 105,
+      "viewBox": "0 0 121 105",
+      "color": "#FFFFFF",
+      "background": "dark"
+    },
+    {
+      "id": "d6e-mark-gray",
+      "path": "logos/mark/d6e-gray.svg",
+      "kind": "mark",
+      "format": "svg",
+      "width": 121,
+      "height": 105,
+      "viewBox": "0 0 121 105",
+      "color": "#8A9296"
+    },
+    {
+      "id": "d6e-mark-light-gray",
+      "path": "logos/mark/d6e-light-gray.svg",
+      "kind": "mark",
+      "format": "svg",
+      "width": 121,
+      "height": 105,
+      "viewBox": "0 0 121 105",
+      "color": "#C7CCCF"
+    },
+    {
+      "id": "d6e-mark-raster-512",
+      "path": "logos/mark/d6e-mark-512x512.png",
+      "kind": "mark",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "background": "white",
+      "alpha": false
+    },
+    {
+      "id": "d6e-mark-on-white",
+      "path": "logos/mark/backgrounds/d6e-on-white.svg",
+      "kind": "mark-background",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "viewBox": "0 0 512 512",
+      "color": "#231815",
+      "background": "#FFFFFF"
+    },
+    {
+      "id": "d6e-mark-on-ink",
+      "path": "logos/mark/backgrounds/d6e-on-ink.svg",
+      "kind": "mark-background",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "viewBox": "0 0 512 512",
+      "color": "#FFFFFF",
+      "background": "#231815"
+    },
+    {
+      "id": "d6e-mark-on-gray",
+      "path": "logos/mark/backgrounds/d6e-on-gray.svg",
+      "kind": "mark-background",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "viewBox": "0 0 512 512",
+      "color": "#FFFFFF",
+      "background": "#8A9296"
+    },
+    {
+      "id": "d6e-mark-on-light-gray",
+      "path": "logos/mark/backgrounds/d6e-on-light-gray.svg",
+      "kind": "mark-background",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "viewBox": "0 0 512 512",
+      "color": "#231815",
+      "background": "#C7CCCF"
+    },
+    {
+      "id": "d6e-global-vertical",
+      "path": "logos/lockups/global/d6e-global.svg",
+      "kind": "lockup",
+      "region": "global",
+      "orientation": "vertical",
+      "format": "svg",
+      "width": 148,
+      "height": 177,
+      "viewBox": "0 0 148 177",
+      "color": "#231815"
+    },
+    {
+      "id": "d6e-global-horizontal",
+      "path": "logos/lockups/global/d6e-global-horizontal.svg",
+      "kind": "lockup",
+      "region": "global",
+      "orientation": "horizontal",
+      "format": "svg",
+      "width": 91,
+      "height": 11,
+      "viewBox": "0 0 91 11",
+      "color": "#231815"
+    },
+    {
+      "id": "d6e-japan-vertical",
+      "path": "logos/lockups/japan/d6e-japan.svg",
+      "kind": "lockup",
+      "region": "japan",
+      "orientation": "vertical",
+      "format": "svg",
+      "width": 148,
+      "height": 177,
+      "viewBox": "0 0 148 177",
+      "color": "#231815"
+    },
+    {
+      "id": "d6e-japan-horizontal",
+      "path": "logos/lockups/japan/d6e-japan-horizontal.svg",
+      "kind": "lockup",
+      "region": "japan",
+      "orientation": "horizontal",
+      "format": "svg",
+      "width": 123,
+      "height": 13,
+      "viewBox": "0 0 123 13",
+      "color": "#231815"
+    }
+  ],
+  "colors": [
+    { "id": "ink", "hex": "#231815" },
+    { "id": "gray", "hex": "#8A9296" },
+    { "id": "light-gray", "hex": "#C7CCCF" },
+    { "id": "white", "hex": "#FFFFFF" }
+  ]
+}
